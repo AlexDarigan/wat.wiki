@@ -2,7 +2,8 @@
 
 WAT (Waiting and Testing) is a plugin for the Godot Game Engine to help you write tests for your GDScript code. 
 
-*warning*: WAT acts as if it were a part of the editor itself which means there may be some unforeseen consequences, so for
+*_warning_*: 
+WAT acts as if it were a part of the editor itself which means there may be some unforeseen consequences, so for
 your own sake, please take care to have a backup of your project somewhere (preferably a VCS like github itself)
 
 # Compatability
