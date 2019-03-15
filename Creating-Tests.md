@@ -1,7 +1,7 @@
 1) Goto your tests folder (that you should have created on installing WAT)
 2) Create a script that extends from WATTest
-3) Name this script "test_<NAMEHERE>"
-4) Create a method called "test_<NAMEHERE>" that takes no parameters inside that script
+3) Name this script "test_NAMEHERE"
+4) Create a method called "test_NAMEHERE" that takes no parameters inside that script
 5) Inside that method, call into the inherieted expect property to test. 
 
 e.g
