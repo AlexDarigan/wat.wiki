@@ -29,7 +29,11 @@ Test Scripts are all children of the root. Test Script branches tell us how many
 Test Methods are all children of their respective test script parents. Test Methods tell us how many of their expectations
 passed. In this case 1 of 2 expectations passed.
 
-When an expectation passes, it turns green. In this case 5 + 5 is equal to 10 has passed. However 10 - 5 is equal to 5 did not pass. If we look to the right side of that Expect we see "Result | INT | 50 | != | INT | 5" telling us that the actual result we got (in this case 50) from calc.subtract  is not the one we expected (5) indicating a bug in our code. 
+When an expectation passes, it turns green. In this case 5 + 5 is equal to 10 has passed. However 10 - 5 is equal to 5 did not pass. If we look to the right side of that Expect we see 
+
+"Result | INT | 50 | != | INT | 5" 
+
+telling us that the actual result we got (in this case 50) from calc.subtract is not the one we expected (5) indicating a bug in our code. 
 
 Let's take a look at the subtract method of our Calculator script.
 
