@@ -44,7 +44,8 @@ The inverse of is_equal
 ```
 is_greater_than(greater, lesser, expected: String) -> void:
 
-Takes two values of any type and succeeds if the first value is greater than the second
+Takes two values of any type and succeeds if the first value is 
+greater than the second
 ```
 <br></br>
 <a name="islessthan"></a>
