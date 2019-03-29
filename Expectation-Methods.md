@@ -19,7 +19,6 @@ on the left side of the results tree.
 [is not null](#isnotnull) |
 
 # Expectation Methods
-<br></br>
 
 <a name ="istrue"></a>
 ```
