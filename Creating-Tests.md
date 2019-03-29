@@ -21,4 +21,32 @@ We get the following results:
 
 ![results](https://github.com/CodeDarigan/WAT/blob/master/screenshots/calcresults.png)
 
+The root of this tree holds information about how many test scripts passed. In this case 0 of 1 test scripts passed. 
+
+Test Scripts are all children of the root. Test Script branches tell us how many of their test methods passed. In this case
+0 of 1 test methods passed.
+
+Test Methods are all children of their respective test script parents. Test Methods tell us how many of their expectations
+passed. In this case 1 of 2 expectations passed.
+
+When an expectation passes, it turns green. In this case 5 + 5 is equal to 10 has passed. However 10 - 5 is equal to 5 did not pass. If we look to the right side of that Expect we see "Result | INT | 50 | != | INT | 5" telling us that the actual result we got (in this case 50) from calc.subtract  is not the one we expected (5) indicating a bug in our code. 
+
+Let's take a look at the subtract method of our Calculator script.
+
+![calculatorscript](https://github.com/CodeDarigan/WAT/blob/master/screenshots/calcscript.png)
+
+It seems instead of using - (minus operator) for our subtract method, we used the * (multiplication operator). This is valid code so it wouldn't cause a warning but it is still incorrect code. 
+
+5) Fix the error (in this case change * to -)
+6) Run the tests again
+
+![rerunresults](https://github.com/CodeDarigan/WAT/blob/master/screenshots/calc_fixed_result.png)
+
+Our error was corrected. We got the expected value. 
+
+The expecations went green because they were correct. The test method went green because all of its expectations were met. The test script went green because all of its test methods were correct and finally the test root went green because all of the test scripts were correct.
+
+Next: Expectation Methods
+
+
 *This should have been created in your project root manually when you installed WAT.
