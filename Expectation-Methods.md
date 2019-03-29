@@ -3,14 +3,14 @@
 When writing tests, you make use of an "expect" script that contains a number of helper methods to simplify your testing needs. All of these methods make use of an "expectation" string value as their last argument that is the message we see
 on the left side of the results tree.
 
-[is_true](#istrue) |
-[is_false](#isfalse) |
-[is_equal](#isequal) |
-[is_not_equal](#isnotequal) |
-[is_greater_than](#isgreaterthan) |
-[is_less_than](#islessthan) |
-[is_equal_or_greater_than](#isequalorgreaterthan) |
-[is_equal_or_less_than](#isequalorlessthan) |
+[is true](#istrue) |
+[is false](#isfalse) |
+[is equal](#isequal) |
+[is not equal](#isnotequal) |
+[is greater than](#isgreaterthan) |
+[is less than](#islessthan) |
+[is equal or greater than](#isequalorgreaterthan) |
+[is equal or less than](#isequalorlessthan) |
 [is in range](#isinrange) |
 
 <a name ="istrue"></a>
