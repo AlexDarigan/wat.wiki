@@ -7,6 +7,10 @@ on the left side of the results tree.
 [is_false](#isfalse) |
 [is_equal](#isequal) |
 [is_not_equal](#isnotequal) |
+[is_greater_than](#isgreaterthan) |
+[is_less_than](#islessthan) |
+[is_equal_or_greater_than](#isequalorgreaterthan) |
+[is_equal_or_less_than](#isequalorlessthan) |
 
 <a name ="istrue"></a>
 ```
@@ -24,28 +28,28 @@ The inverse of is_true
 
 <a name="isequal"></a>
 ```
-is_equal(a: Variant, b: Variant, expected: String) -> void:
+is_equal(a, b, expected: String) -> void:
 
 Compares two values of any type and succeeds if their equal
 ```
 
 <a name="isnotequal"></a>
 ```
-is_not_equal(a: Variant, b: Variant, expected: String) -> void:
+is_not_equal(a, b, expected: String) -> void:
 
 The inverse of is_equal
 ```
 
 <a name="isgreaterthan"></a>
 ```
-is_greater_than(greater: Variant, lesser: Variant, expected: String) -> void:
+is_greater_than(greater, lesser, expected: String) -> void:
 
 Takes two values of any type and succeeds if the first value is greater than the second
 ```
 
 <a name="islessthan"></a>
 ```
-is_less_than(lesser: Variant, greater: Variant, expected: String) -> void:
+is_less_than(lesser, greater, expected: String) -> void:
 
 The inverse of is_greater than
 (note: The lesser value is the first argument)
@@ -53,14 +57,14 @@ The inverse of is_greater than
 
 <a name="isequalorgreaterthan"></a>
 ```
-is_equal_or_greater_than(greater_or_equal: Variant, lesser_or_equal: Variant, expected: String) -> void:
+is_equal_or_greater_than(greater_or_equal, lesser_or_equal, expected: String) -> void:
 
 Takes two value of any type and succeeds if the first is equal to or greater than the second.
 ```
 
 <a name="isequalorlessthan"></a>
 ```
-is_equal_or_less_than(lesser_or_equal: Variant, greater_or_equal: Variant, expected: String) -> void:
+is_equal_or_less_than(lesser_or_equal, greater_or_equal, expected: String) -> void:
 
 The inverse of is_equal_or_greater_than
 (note: The_lesser_or_equal value is the first arguments)
