@@ -1,6 +1,18 @@
 # Expectation Methods
 
-When writing tests, you make use of an "expect" script. Expect methods all take a string message as their last argument (which should be a reflection of your expectation about the test). 
+When writing tests, you make use of an "expect" script that contains a number of helper methods to simplify your testing needs.
+
+[is_true](#istrue) |
+
+### is true<a name ="istrue"></a>
+```
+is_true(bool, expect: String)
+
+Parameters:
+- value: bool
+- expectation: String
+Description: Takes in a boolean value and an expectation String, outputs wheter the value was true or not
+
 
 [is_true](#istrue) |
 [is_false](#isfalse) |
@@ -30,5 +42,4 @@ When writing tests, you make use of an "expect" script. Expect methods all take 
 [string_ends_with](#stringendswith) |
 [string_does_not_end_with](#stringdoesnotendwith) |
 
-### is true<a name ="istrue"></a>
 ### is false<a name="isfalse"></a>
