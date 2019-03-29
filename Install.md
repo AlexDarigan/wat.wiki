@@ -4,10 +4,13 @@
 4) Set WAT Test Runner to active
 5) Exit
 6) You should now see "WAT Test Runner" beside the "AssetLib" button in your editor.
+7) Create a folder called "tests" in your projects root**
 
 ![placement](https://github.com/CodeDarigan/WAT/blob/master/screenshots/place.png))
 
 *If you do not have an addons folder, extract the addons folder instead
+
+**In future versions, we will implement a QoL feature for this.
 
 # This is a link 
 Next: Creating Tests
