@@ -136,3 +136,72 @@ is_not_null(value, expected: String) -> void:
 
 The inverse of is_null
 ```
+<br></br>
+<a name="wascalled"></a>
+```
+was_called(double, a: String = "", b: String = "", c: String = "") -> void:
+
+Requires: DOUBLE
+
+Takes in a double with up to three values. 
+
+If the double is a scene, values are:
+
+a = nodepath: String, b = method: String, c = expected: String
+
+else if the double is a script, values are:
+
+a = method: String, b = expected: String
+
+Succeeds if the method was called on the double one or more times
+```
+<br></br>
+<a name="wasnotcalled"></a>
+was_not_called(double, a: String = "", b: String = "", c: String = "") -> void:
+
+Requires: DOUBLE
+The inverse of was_called
+```
+<br></br>
+<a name="wascalledwitharg"></a>
+```
+was_called_with_arguments(double, method: String, arguments: Dictionary, expected: String) -> void:
+
+Requires: DOUBLE
+Note: This only works with Script not Scene doubles as of now
+
+The arguments is a "arg_name: value_value" pair (e.g "{expected: "this is the value"})
+
+Succeeds if the method was called with all of the args in the argument dictionary matching the calls values
+```
+<br></br>
+<a name="signalwasemitted"></a>
+```
+signal_was_emitted(_signal: String, expected: String) -> void:
+
+Requires: WATCH
+
+Succeeds if the signal was emitted at least once
+```
+<br></br>
+<a name="signalwasnoteitted"></a>
+signal_was_not_emitted(_signal: String, expected: String) -> void:
+
+Requires: WATCH
+
+The inverse of signal_was_emitted
+```
+<br></br>
+<a name="stringcontains"></a>
+```
+string_contains(value, string: String, expected: String) -> void:
+
+Succeeds if string contains value
+```
+<br></br>
+<a name="stringdoesnotcontain">
+```
+string_does_not_contain(value, string: String, expected: String) -> void:
+
+The inverse of string_contains
+```
