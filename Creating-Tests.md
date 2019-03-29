@@ -4,6 +4,8 @@
 3) Name the script test_YOURNAMEHERE
 4) Save the script in your tests folder*
 
+(*This should have been created in your project root manually when you installed WAT.)
+
 # Adding Test Methods to Test Scripts
 1) Create a method named test_YOURNAMEHERE
 2) Inside this method, use the built-in expect property to run tests
@@ -51,6 +53,3 @@ Our error was corrected. We got the expected value.
 The expecations went green because they were correct. The test method went green because all of its expectations were met. The test script went green because all of its test methods were correct and finally the test root went green because all of the test scripts were correct.
 
 Next: Expectation Methods
-
-
-*This should have been created in your project root manually when you installed WAT.
