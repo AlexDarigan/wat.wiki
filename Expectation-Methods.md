@@ -17,7 +17,7 @@ Takes a boolean value and succeeds if it is true
 ```
 is_false(value: bool, expectation: String) -> void:
 
-The inverse of is_true(#istrue)
+The inverse of [is_true](#istrue)
 ```
 [is_equal](#isequal) |
 [is_not_equal](#isnotequal) |
