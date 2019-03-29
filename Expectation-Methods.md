@@ -193,6 +193,7 @@ Succeeds if the signal was emitted at least once
 ```
 <br></br>
 <a name="signalwasnotemitted"></a>
+```
 signal_was_not_emitted(_signal: String, expected: String) -> void:
 
 Requires: WATCH
