@@ -19,12 +19,16 @@ is_true(value: bool, expected: String) -> void:
 Takes a boolean value and succeeds if it is true
 ```
 
+
+
 <a name="isfalse"></a>
 ```
 is_false(value: bool, expected: String) -> void:
 
 The inverse of is_true
 ```
+
+
 
 <a name="isequal"></a>
 ```
