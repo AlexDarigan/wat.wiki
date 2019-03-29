@@ -25,28 +25,28 @@ is_false(value: bool, expected: String) -> void:
 
 The inverse of is_true
 ```
-<br>
+<br></br>
 <a name="isequal"></a>
 ```
 is_equal(a, b, expected: String) -> void:
 
 Compares two values of any type and succeeds if their equal
 ```
-<br>
+<br></br>
 <a name="isnotequal"></a>
 ```
 is_not_equal(a, b, expected: String) -> void:
 
 The inverse of is_equal
 ```
-
+<br></br>
 <a name="isgreaterthan"></a>
 ```
 is_greater_than(greater, lesser, expected: String) -> void:
 
 Takes two values of any type and succeeds if the first value is greater than the second
 ```
-
+<br></br>
 <a name="islessthan"></a>
 ```
 is_less_than(lesser, greater, expected: String) -> void:
@@ -54,14 +54,14 @@ is_less_than(lesser, greater, expected: String) -> void:
 The inverse of is_greater than
 (note: The lesser value is the first argument)
 ```
-
+<br></br>
 <a name="isequalorgreaterthan"></a>
 ```
 is_equal_or_greater_than(greater_or_equal, lesser_or_equal, expected: String) -> void:
 
 Takes two value of any type and succeeds if the first is equal to or greater than the second.
 ```
-
+<br></br>
 <a name="isequalorlessthan"></a>
 ```
 is_equal_or_less_than(lesser_or_equal, greater_or_equal, expected: String) -> void:
