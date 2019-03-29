@@ -17,6 +17,13 @@ on the left side of the results tree.
 [is not type](#isnottype) |
 [is null](#isnull) |
 [is not null](#isnotnull) |
+[was called](#wascalled) |
+[was not called](#wasnotcalled) |
+[was called with arguments](#wascalledwithargs) |
+[signal was emitted](#signalwasemitted) |
+[signal was not emitted](#signalwasnotemitted) |
+[string contains](#stringcontains) |
+[string does not contain](#stringdoesnotcontain) |
 
 # Expectation Methods
 
@@ -157,13 +164,14 @@ Succeeds if the method was called on the double one or more times
 ```
 <br></br>
 <a name="wasnotcalled"></a>
+```
 was_not_called(double, a: String = "", b: String = "", c: String = "") -> void:
 
 Requires: DOUBLE
 The inverse of was_called
 ```
 <br></br>
-<a name="wascalledwitharg"></a>
+<a name="wascalledwithargs"></a>
 ```
 was_called_with_arguments(double, method: String, arguments: Dictionary, expected: String) -> void:
 
@@ -184,7 +192,7 @@ Requires: WATCH
 Succeeds if the signal was emitted at least once
 ```
 <br></br>
-<a name="signalwasnoteitted"></a>
+<a name="signalwasnotemitted"></a>
 signal_was_not_emitted(_signal: String, expected: String) -> void:
 
 Requires: WATCH
