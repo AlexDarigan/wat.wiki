@@ -12,6 +12,13 @@ on the left side of the results tree.
 [is equal or greater than](#isequalorgreaterthan) |
 [is equal or less than](#isequalorlessthan) |
 [is in range](#isinrange) |
+[is not in range](#isnotinrange) |
+[has](#has) |
+[does not have](#doesnothave) |
+[is type](#istype) |
+[is not type](#isnottype) |
+[is null](#isnull) |
+[is not null](#isnotnull) |
 
 <a name ="istrue"></a>
 ```
