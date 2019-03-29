@@ -1,5 +1,3 @@
-# Expectation Methods
-
 When writing tests, you make use of an "expect" script that contains a number of helper methods to simplify your testing needs. All of these methods make use of an "expectation" string value as their last argument that is the message we see
 on the left side of the results tree.
 
@@ -19,6 +17,9 @@ on the left side of the results tree.
 [is not type](#isnottype) |
 [is null](#isnull) |
 [is not null](#isnotnull) |
+
+# Expectation Methods
+<br></br>
 
 <a name ="istrue"></a>
 ```
