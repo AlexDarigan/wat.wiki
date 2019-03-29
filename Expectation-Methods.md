@@ -5,44 +5,62 @@ on the left side of the results tree.
 
 [is_true](#istrue) |
 [is_false](#isfalse) |
+[is_equal](#isequal) |
+[is_not_equal](#isnotequal) |
 
 <a name ="istrue"></a>
 ```
-is_true(value: bool, expect: String) -> void:
+is_true(value: bool, expected: String) -> void:
 
 Takes a boolean value and succeeds if it is true
 ```
 
 <a name="isfalse"></a>
 ```
-is_false(value: bool, expectation: String) -> void:
+is_false(value: bool, expected: String) -> void:
 
-The inverse of [is_true](#istrue)
+The inverse of is_true
 ```
-[is_equal](#isequal) |
-[is_not_equal](#isnotequal) |
-[is_greater_than](#isgreaterthan) |
-[is_less_than](#islessthan) |
-[is_equal_or_greater_than](#isequalorgreater) |
-[is_equal or less than](#isequalorless) |
-[is_in_range](#isinrange) |
-[is_not_in_range](#isnotinrange) |
-[has](#has) |
-[does_not_have](#doesnothave) |
-[is_type](#istype) |
-[is not_type](#isnottype) |
-[is_null](#isnull) |
-[is_not_null](#isnotnull) |
-[was_called](#wascalled) |
-[was_not_called](#wasnotcalled) |
-[was_called_with_arguments](#wascalledwitharguments) |
-[signal_was_emitted](#signalwasemitted) |
-[signal_was_not_emitted](#signalwasnotemitted) |
-[string_contains](#stringcontains) |
-[string_does_not_contain](#stringdoesnotcontain) |
-[string_begins_with](#stringbeginswith) |
-[string_does_not_begin_with](#stringdoesnotbeginwith) |
-[string_ends_with](#stringendswith) |
-[string_does_not_end_with](#stringdoesnotendwith) |
 
-### is false<a name="isfalse"></a>
+<a name="isequal"></a>
+```
+is_equal(a: Variant, b: Variant, expected: String) -> void:
+
+Compares two values of any type and succeeds if their equal
+```
+
+<a name="isnotequal"></a>
+```
+is_not_equal(a: Variant, b: Variant, expected: String) -> void:
+
+The inverse of is_equal
+```
+
+<a name="isgreaterthan"></a>
+```
+is_greater_than(greater: Variant, lesser: Variant, expected: String) -> void:
+
+Takes two values of any type and succeeds if the first value is greater than the second
+```
+
+<a name="islessthan"></a>
+```
+is_less_than(lesser: Variant, greater: Variant, expected: String) -> void:
+
+The inverse of is_greater than
+(note: The lesser value is the first argument)
+```
+
+<a name="isequalorgreaterthan"></a>
+```
+is_equal_or_greater_than(greater_or_equal: Variant, lesser_or_equal: Variant, expected: String) -> void:
+
+Takes two value of any type and succeeds if the first is equal to or greater than the second.
+```
+
+<a name="isequalorlessthan"></a>
+```
+is_equal_or_less_than(lesser_or_equal: Variant, greater_or_equal: Variant, expected: String) -> void:
+
+The inverse of is_equal_or_greater_than
+(note: The_lesser_or_equal value is the first arguments)
