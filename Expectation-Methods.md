@@ -70,3 +70,61 @@ is_equal_or_less_than(lesser_or_equal, greater_or_equal, expected: String) -> vo
 The inverse of is_equal_or_greater_than
 (note: The_lesser_or_equal value is the first arguments)
 ```
+<br></br>
+<a name="isinrange"></a>
+```
+is_in_range(value, low, high, expected: String) -> void:
+
+Succeeds if value (which should be numeric) is > (is greater than) low
+and value (is less than) < high
+```
+<br></br>
+<a name="isnotinrange"></a>
+```
+is_not_in_range(value, low, high, expected: String) -> void:
+
+The inverse of is_in_range (not inclusive of the low/high values)
+```
+<br></br>
+<a name="has"></a>
+```
+has(value, container, expected: String) -> void:
+
+Succeeds if a container (Array, Dictionary etc) has value.
+(Note: Does not work with objects)
+```
+<br></br>
+<a name="doesnothave"></a>
+```
+does_not_have(value, container, expected: String) -> void:
+
+The inverse of has
+```
+<br></br>
+<a name="istype"></a>
+```
+is_type(instance, type, expected: String) -> void:
+
+Succeeds if instance of object or built-in is of type (class or built-in value)
+```
+<br></br>
+<a name="isnottype"></a>
+```
+is_not_type(instance, type, expected: String) -> void:
+
+The inverse of is_type
+```
+<br></br>
+<a name="isnull"></a>
+```
+is_null(value, expected: String) -> void:
+
+Succeeds if value is null
+```
+<br></br>
+<a name="isnotnull"></a>
+```
+is_not_null(value, expected: String) -> void:
+
+The inverse of is_null
+```
