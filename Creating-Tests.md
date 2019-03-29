@@ -1,11 +1,11 @@
 # Creating Test Scripts
 1) Create a new script
 2) Extend this script from WATTest
-3) Name the script test_<YOURNAMEHERE>
+3) Name the script test_YOURNAMEHERE
 4) Save the script in your tests folder*
 
 # Adding Test Methods to Test Scripts
-1) Create a method named test_<YOURNAMEHERE>
+1) Create a method named test_YOURNAMEHERE
 2) Inside this method, use the built-in expect property to run tests
 
 e.g In this case we're using a Calculator script elsewhere and making sure our return values from its simple functions are as predicted.
