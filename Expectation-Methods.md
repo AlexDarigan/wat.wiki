@@ -11,6 +11,7 @@ on the left side of the results tree.
 [is_less_than](#islessthan) |
 [is_equal_or_greater_than](#isequalorgreaterthan) |
 [is_equal_or_less_than](#isequalorlessthan) |
+[is in range](#isinrange) |
 
 <a name ="istrue"></a>
 ```
