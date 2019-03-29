@@ -38,7 +38,7 @@ The inverse of is_true
 ```
 is_equal(a, b, expected: String) -> void:
 
-Compares two values of any type and succeeds if their equal
+Compares two values of any type and succeeds if they are equal
 ```
 <br></br>
 <a name="isnotequal"></a>
