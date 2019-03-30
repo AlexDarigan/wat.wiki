@@ -1,4 +1,4 @@
-# Creating Test Scripts
+## Creating Test Scripts
 1) Create a new script
 2) Extend this script from WATTest
 3) Name the script test_YOURNAMEHERE
@@ -51,5 +51,21 @@ It seems instead of using - (minus operator) for our subtract method, we used th
 Our error was corrected. We got the expected value. 
 
 The expecations went green because they were correct. The test method went green because all of its expectations were met. The test script went green because all of its test methods were correct and finally the test root went green because all of the test scripts were correct.
+
+## Fixtures
+
+In our example, we had written the following code:
+
+`var calc = calculator'
+
+Often when testing a script, we may want to create a fresh version of it (especially if it is stateful as games tend to be). With this in mind, WAT has four additional methods that you can override:
+
+- start(): This runs before any of the tests and can help set up something you want to test in each of your scripts but state doesn't matter (for example our calculator script):
+
+- pre(): This runs before each method. It is useful to run to refresh objects that require state (a scorekeeper script for example)
+
+- post(): This runs after every test. It can be used to free any extraneous objects that might be floating around in memory (though often pre() may take care of that anyway).
+
+- end(): This runs once the script has finished testing every method. 
 
 Next: Expectation Methods
