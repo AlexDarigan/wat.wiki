@@ -12,5 +12,4 @@
 
 **In future versions, we will implement a QoL feature for this.
 
-# This is a link 
-Next: Creating Tests
+Next: [Creating Tests](https://github.com/CodeDarigan/WAT/wiki/Creating-Tests)
