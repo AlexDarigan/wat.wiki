@@ -10,7 +10,7 @@ extends WATTest
 func test_speed():
     var forcefield = battleroyaleforcefield.new()
     add_child(forcefield)
-    simulate(forecedfield, 1, 5)
+    simulate(forecefield, 1, 5)
 ```
 
 This will process with a delta of 5 once. 
