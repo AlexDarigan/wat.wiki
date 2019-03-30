@@ -12,3 +12,5 @@ func test_track_signals():
 ```
 
 When this is implemented, you can use the signal based expectation methods.
+
+You may also require the use of the [Simulate](https://github.com/CodeDarigan/WAT/wiki/Signal-Watchers) method if your signals are not immediate.
