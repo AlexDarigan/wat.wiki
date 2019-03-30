@@ -1,4 +1,4 @@
-Credit to bitwes of [GUT](https://github.com/bitwes/Gut) 
+Credit to bitwes of [GUT](https://github.com/bitwes/Gut) for this piece of code.
 
 In some cases, you may need to speed up the time in your scripts (if you're waiting for a yield* or a certain signal to be processed). In this case, you can use the simulate method from your test script: `simulate(obj, times, delta)`
 
