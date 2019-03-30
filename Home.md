@@ -13,28 +13,14 @@ robust testing.
 
 ### Getting Started
 
-- Install
-- Creating Tests
-- Expectations
+- [Install](https://github.com/CodeDarigan/WAT/wiki/Install)
+- [Creating Tests](https://github.com/CodeDarigan/WAT/wiki/Creating-Tests)
+- [Expectations](https://github.com/CodeDarigan/WAT/wiki/Expectation-Methods)
 
 ### Advanced Use
- - Simulate
- - Yielding
- - Doubles
-
-### Roadmap?
-
-There were a lot of obvious ideas on what should be done however some felt like they might require more community input. So
-I've decided to leave things I'd *like* to do down below.
-
-- Doubling Inner Classes
-- Doubling Scenes
-- Handling Configuration Files
-- Modify Display to it looks more native to Godot
-- Use from Command Line
-- Better error handling
-- Add more example tests
-- create a full game example test (something like Pong, Breakout, Mario etc).
+ - [Simulate](https://github.com/CodeDarigan/WAT/wiki/Simulate)
+ - [Doubles](https://github.com/CodeDarigan/WAT/wiki/Doubles)
+ - [Signal Watchers](https://github.com/CodeDarigan/WAT/wiki/Signal-Watchers)
 
 ### Licence
 
