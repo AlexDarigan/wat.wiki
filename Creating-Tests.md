@@ -68,4 +68,4 @@ Often when testing a script, we may want to create a fresh version of it (especi
 
 - end(): This runs once the script has finished testing every method. 
 
-Next: Expectation Methods
+Next: [Expectation Methods](https://github.com/CodeDarigan/WAT/wiki/Expectation-Methods)
