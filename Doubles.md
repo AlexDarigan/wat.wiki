@@ -2,11 +2,11 @@
 
 When testing your more complicated scripts and/or scenes that require other scripts, you will need to make use of Test Doubles, either because you don't have those dependencies implemented yet or because you want to localize your potential problem zone to the current script your test.
 
-You can double loaded scripts by calling: var double = double.script(arg) 
+You can double loaded scripts by calling: `var double = double.script(arg)` 
 
 where the argument can be, A string path to a script (eg. "res://example.gd"), a loaded script (eg. const example = preload("res://example.gd") or a classname (eg. Example)
 
-You can double loaded scenes by calling: var double = double.scene(arg)
+You can double loaded scenes by calling: `var double = double.scene(arg)`
 
 Where the argument can be a string path to the scene (eg "res://example.tscn") or a loaded packedscene (eg. const example = preload("res://example.tscn")
 
