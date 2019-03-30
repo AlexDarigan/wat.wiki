@@ -22,6 +22,8 @@ robust testing.
  - [Doubles](https://github.com/CodeDarigan/WAT/wiki/Doubles)
  - [Signal Watchers](https://github.com/CodeDarigan/WAT/wiki/Signal-Watchers)
 
+[Roadmap](https://github.com/CodeDarigan/WAT/wiki/Roadmap)
+
 ### Licence
 
 WAT is licenced under MIT, so go mad and fork yer own!
