@@ -52,4 +52,4 @@ Doubles also have an additional execute method that lets you invoke methods manu
 
 e.g "double.execute("register", 2, "alex", "supersecretpassword")
 
-Next: WATCH
+Next: [Signal Watchers](https://github.com/CodeDarigan/WAT/wiki/Signal-Watchers)
