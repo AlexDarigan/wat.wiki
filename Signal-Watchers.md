@@ -4,7 +4,8 @@ WAT Test comes with the watch method that lets you track signals along with thei
 
 e.g
 
-```extends WATTest
+```
+extends WATTest
 
 func test_track_signals():
     var emitter = bomb.new()
