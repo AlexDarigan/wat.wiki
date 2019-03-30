@@ -45,3 +45,11 @@ In this case, the doubled register method will return true (if it doesn't find a
 When doubling a scene, you need to add a string nodepath to the node that has the method you want to stub. For example, if the tree is root -> A, you would write:
 
 double.stub("A", "register", {"username": "feck"}). This is the same for most scene doubles as well. Use "." if you want to access the root.
+
+## Execute
+
+Doubles also have an additional execute method that lets you invoke methods manually, it requires the string method name, the int arg count, then the arguments as a seperated list.
+
+e.g "double.execute("register", 2, "alex", "supersecretpassword")
+
+Next: WATCH
