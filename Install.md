@@ -1,15 +1,14 @@
-1) Clone the repo
-2) Place the WAT folder from the downloaded repo into your project's addons folder*
-3) Go to Project Settings -> Plugins
-4) Set WAT Test Runner to active
-5) Exit
-6) You should now see "WAT Test Runner" beside the "AssetLib" button in your editor.
-7) Create a folder called "tests" in your projects root**
+## Release Zip
 
-![placement](https://github.com/CodeDarigan/WAT/blob/master/screenshots/place.png)
+You can install WAT by downloading the source code from the [release](https://github.com/CodeDarigan/WAT/releases/tag/7e63a00) page and unzipping it inside Godot's project root.
 
-*If you do not have an addons folder, extract the addons folder instead
+## Godot AssetLib
 
-**In future versions, we will implement a QoL feature for this.
+__waiting for approval__
 
-Next: [Creating Tests](https://github.com/CodeDarigan/WAT/wiki/Creating-Tests)
+## Set Up
+
+1) Activate WAT by going to Project Settings -> Plugins -> WAT -> Activate
+2) Create a tests* folder with any number of additional sub-folders inside tests
+3) Create Tests that extend from WATTest and place them inside the test folder
+4) Click run all tests on the WAT UI
