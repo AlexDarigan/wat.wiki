@@ -21,6 +21,8 @@ robust testing.
  - [Simulate](https://github.com/CodeDarigan/WAT/wiki/Simulate)
  - [Doubles](https://github.com/CodeDarigan/WAT/wiki/Doubles)
  - [Signal Watchers](https://github.com/CodeDarigan/WAT/wiki/Signal-Watchers)
+ - [Yielding](https://github.com/CodeDarigan/WAT/wiki/Yielding)
+ - [UI & Settings](https://github.com/CodeDarigan/WAT/wiki/UI-&-Settings)
 
 [Roadmap](https://github.com/CodeDarigan/WAT/wiki/Roadmap)
 
