@@ -16,7 +16,7 @@ __Default Settings__ : Resets everything to the base default setting.
 
 ### ENFORCE TYPING
 
-Enforce Typing is a set of settings intended on how to handle optional typing when doubling scripts. 
+Enforce Typing is a set of settings intended on how to handle optional typing when [doubling](https://github.com/CodeDarigan/WAT/wiki/Doubles) scripts. 
 
 __Parameters__: 
   - When ticked, any parameters in a doubled script with a type keep their types in their copy. 
