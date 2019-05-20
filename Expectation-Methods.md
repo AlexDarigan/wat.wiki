@@ -137,7 +137,9 @@ The inverse of is_class_instance
 ```
 is_built_in_type(value, type: int, expected: String) -> void:
 
-This compares the value against the built in type id (which can be found in Godot's global TYPE_ enum)
+This compares the value against the built in type id (which can 
+be found in Godot's global TYPE_ enum)
+
 For example, 10.0 == TYPE_REAL (real being a float)
 ```
 <br></br>
