@@ -24,8 +24,6 @@ robust testing.
  - [Yielding](https://github.com/CodeDarigan/WAT/wiki/Yielding)
  - [UI & Settings](https://github.com/CodeDarigan/WAT/wiki/UI-&-Settings)
 
-[Roadmap](https://github.com/CodeDarigan/WAT/wiki/Roadmap)
-
 ### Licence
 
 WAT is MIT. So go mad and fork yer own!
