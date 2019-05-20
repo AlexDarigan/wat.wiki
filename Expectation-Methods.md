@@ -13,8 +13,10 @@ on the left side of the results tree.
 [is not in range](#isnotinrange) |
 [has](#has) |
 [does not have](#doesnothave) |
-[is type](#istype) |
-[is not type](#isnottype) |
+[is class instance](#isclassinstance) |
+[is not class instance](#isnotclassinstance) |
+[is built in type](#isbuiltin) |
+[is not built in type](#isnotbuiltin) |
 [is null](#isnull) |
 [is not null](#isnotnull) |
 [was called](#wascalled) |
@@ -116,18 +118,34 @@ does_not_have(value, container, expected: String) -> void:
 The inverse of has
 ```
 <br></br>
-<a name="istype"></a>
+<a name="isclassinstance"></a>
 ```
-is_type(instance, type, expected: String) -> void:
+is_class_instance(instance, type: Script, expected: String) -> void:
 
-Succeeds if instance of object or built-in is of type (class or built-in value)
+Succeeds if instance of object is of class type
+(Use "is_built_in_type" for builtin types like ints, floats etc)
 ```
 <br></br>
-<a name="isnottype"></a>
+<a name="isnotclassinstance"></a>
 ```
-is_not_type(instance, type, expected: String) -> void:
+is_not_class_instance(instance, type: Script, expected: String) -> void:
 
-The inverse of is_type
+The inverse of is_class_instance
+```
+<br></br>
+<a name="isbuiltin"></a>
+```
+is_built_in_type(value, type: int, expected: String) -> void:
+
+This compares the value against the built in type id (which can be found in Godot's global TYPE_ enum)
+For example, 10.0 == TYPE_REAL (real being a float)
+```
+<br></br>
+<a name="isnotbuiltin"></a>
+```
+is_not_built_in_type(value, type: int, expected: String) -> void:
+
+The inverse of is built in type
 ```
 <br></br>
 <a name="isnull"></a>
