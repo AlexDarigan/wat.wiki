@@ -12,6 +12,8 @@ Where the argument can be a string path to the scene (eg "res://example.tscn") o
 
 var double holds a manager for the double instance and is not the instance itself. When you need to pass in the dependency, pass in the instance attribute e.g "class_to_be_tested.new(double.instance)
 
+In either the post or end methods of a test script, you must call free on the double instance (ie double.instance.free()) to clear it from memory if no other script will be freeing it. 
+
 ### Note:
 At this moment you cannot double inner classes (if you do have an inner class in a script you are doubling, all of their properties will be merged into the base script, avoid doing this because it could easily cause a name conflict)
 
